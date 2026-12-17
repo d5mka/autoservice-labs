@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+    <list key="ru.sfedu.autoservice.planets">
+        <item>Земля</item>
+        <item>Сатурн</item>
+        <item>Марс</item>
+        <item>Венера</item>
+    </list>
+    <map key="ru.sfedu.autoservice.month">
+        <entry key="1">Январь</entry>
+        <entry key="2">Февраль</entry>
+        <entry key="3">Март</entry>
+        <entry key="4">Апрель</entry>
+        <entry key="5">Май</entry>
+        <entry key="6">Июнь</entry>
+        <entry key="7">Июль</entry>
+        <entry key="8">Август</entry>
+        <entry key="9">Сентябрь</entry>
+        <entry key="10">Октябрь</entry>
+        <entry key="11">Ноябрь</entry>
+        <entry key="12">Декабрь</entry>
+    </map>
+</config>
