@@ -1,0 +1,16 @@
+Лабораторная работа 2. Настройка журнализации событий
+
+В этой папке только журнал. Классов автосервиса, гаража и диаграмм здесь нет.
+
+Программа не пишет текст через System.out.println. Сообщения идут в log4j:
+на экран и в файл logs/autoservice.log. При 500 КБ файл сменяется, старых хранится два.
+
+Файлы:
+src/main/resources/log4j2.properties — консоль и файл, уровень DEBUG.
+AutoserviceClient — точка входа. В конструкторе строка starting application.
+Метод logBasicSystemInfo пишет систему, версию Java и рабочий каталог.
+LoggingTest — проверяет, что эти строки попали в файл журнала.
+
+Запуск в IntelliJ: зелёная стрелка у main в AutoserviceClient.
+Тест: зелёная стрелка у LoggingTest.
+После запуска журнал лежит в logs/autoservice.log.
