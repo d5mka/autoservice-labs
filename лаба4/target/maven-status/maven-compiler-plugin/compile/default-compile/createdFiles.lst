@@ -1,0 +1,8 @@
+ru/sfedu/autoservice/history/HistoryContent.class
+ru/sfedu/autoservice/history/OperationStatus.class
+ru/sfedu/autoservice/model/Client.class
+ru/sfedu/autoservice/history/HistoryRepository.class
+ru/sfedu/autoservice/history/MongoHistoryRepository.class
+ru/sfedu/autoservice/history/JsonConverter$1.class
+ru/sfedu/autoservice/Constants.class
+ru/sfedu/autoservice/history/JsonConverter.class
