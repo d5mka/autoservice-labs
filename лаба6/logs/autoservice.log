@@ -1,0 +1,8 @@
+12.11:13.53.02  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/upload15823678173134174346.txt
+12.11:13.53.02 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 6
+12.11:13.53.02 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: no-such-file.txt
+12.11:13.53.02 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/records9177972355837713218.txt записей: 1
+12.11:13.53.02 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/records7848542706763406105.txt записей: 2
+12.11:13.53.02 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/records7848542706763406105.txt записей: 2
+12.11:13.53.02  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/records7848542706763406105.txt проверен, записей 2
+12.11:13.53.02 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/records5139907913223616517.txt записей: 1
