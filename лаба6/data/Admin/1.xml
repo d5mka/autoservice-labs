@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<admin>
+    <id>1</id>
+    <email>Admin</email>
+    <passwordHash>Admin</passwordHash>
+    <firstName>Admin</firstName>
+    <lastName>Admin</lastName>
+    <phone>Admin</phone>
+    <emailVerified>false</emailVerified>
+    <adminLevel>0</adminLevel>
+    <department>Admin</department>
+</admin>

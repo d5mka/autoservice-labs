@@ -38,15 +38,46 @@ public class FileService {
         }
     }
 
-    public void checkRecords(String fileName, String expectedValue, int expectedCount) throws MyException {
+    public List<String> readCsvRecords(String fileName) throws MyException {
         List<String> lines = readRecords(fileName);
-        if (lines.size() != expectedCount) {
-            throw new MyException("Неверное количество записей: " + lines.size());
+        if (lines.isEmpty()) {
+            return List.of();
+        }
+        return lines.subList(1, lines.size());
+    }
+
+    public int countXmlRecords(String fileName) throws MyException {
+        List<String> lines = readRecords(fileName);
+        boolean hasRecord = lines.stream().anyMatch(line -> line.contains("<id>"));
+        return hasRecord ? 1 : 0;
+    }
+
+    public void checkCsv(String fileName, String expectedValue, int expectedCount) throws MyException {
+        List<String> records = readCsvRecords(fileName);
+        check(fileName, records, expectedValue, expectedCount);
+    }
+
+    public void checkXml(String fileName, String expectedValue, int expectedCount) throws MyException {
+        List<String> lines = readRecords(fileName);
+        int count = countXmlRecords(fileName);
+        if (count != expectedCount) {
+            throw new MyException("Неверное количество записей: " + count);
         }
         boolean found = lines.stream().anyMatch(line -> line.contains(expectedValue));
         if (!found) {
             throw new MyException("Значение не найдено: " + expectedValue);
         }
-        log.info("Файл {} проверен, записей {}", fileName, expectedCount);
+        log.info("XML {} проверен, записей {}", fileName, count);
+    }
+
+    private void check(String fileName, List<String> records, String expectedValue, int expectedCount) throws MyException {
+        if (records.size() != expectedCount) {
+            throw new MyException("Неверное количество записей: " + records.size());
+        }
+        boolean found = records.stream().anyMatch(line -> line.contains(expectedValue));
+        if (!found) {
+            throw new MyException("Значение не найдено: " + expectedValue);
+        }
+        log.info("CSV {} проверен, записей {}", fileName, expectedCount);
     }
 }

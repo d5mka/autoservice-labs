@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<vehicle>
+    <id>1</id>
+    <make>Vehicle</make>
+    <model>Vehicle</model>
+    <year>0</year>
+    <vin>Vehicle</vin>
+    <plateNumber>Vehicle</plateNumber>
+    <mileage>0</mileage>
+    <color>Vehicle</color>
+</vehicle>

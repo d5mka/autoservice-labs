@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<master>
+    <id>1</id>
+    <email>Master</email>
+    <passwordHash>Master</passwordHash>
+    <firstName>Master</firstName>
+    <lastName>Master</lastName>
+    <phone>Master</phone>
+    <emailVerified>false</emailVerified>
+    <specialization>Master</specialization>
+    <available>false</available>
+</master>

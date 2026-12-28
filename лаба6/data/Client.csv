@@ -1,0 +1,3 @@
+"COMPANYNAME","DATEOFBIRTH","EMAIL","EMAILVERIFIED","FIRSTNAME","ID","LASTLOGINAT","LASTNAME","LOYALTYPOINTS","PASSWORDHASH","PHONE","PREFERREDPAYMENTMETHOD","REGISTEREDAT","STATUS"
+"","","ivan@mail.ru","false","Иван","1","","Иванов","3","","111","CARD","","ACTIVE"
+"","","maria@mail.ru","false","Мария","2","","Соколова","1","","222","SBP","","ACTIVE"

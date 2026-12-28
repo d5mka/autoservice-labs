@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<part>
+    <id>2</id>
+    <sku>FIL-2</sku>
+    <name>Фильтр</name>
+    <brand>Mann</brand>
+    <unit>шт</unit>
+    <purchasePrice>400.00</purchasePrice>
+    <salePrice>650.00</salePrice>
+    <active>true</active>
+</part>

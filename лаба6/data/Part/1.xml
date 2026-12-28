@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<part>
+    <id>1</id>
+    <sku>OIL-1</sku>
+    <name>Масло</name>
+    <brand>Shell</brand>
+    <unit>л</unit>
+    <purchasePrice>300.00</purchasePrice>
+    <salePrice>450.50</salePrice>
+    <active>true</active>
+</part>

@@ -6,3 +6,1341 @@
 12.11:13.53.02 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/records7848542706763406105.txt записей: 2
 12.11:13.53.02  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/records7848542706763406105.txt проверен, записей 2
 12.11:13.53.02 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/records5139907913223616517.txt записей: 1
+12.18:15.24.00  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/upload16739829906127030463.txt
+12.18:15.24.00 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 6
+12.18:15.24.00 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: no-such-file.txt
+12.18:15.24.00 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/records13135995696696536680.txt записей: 1
+12.18:15.24.00 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/records2707917558869312702.txt записей: 2
+12.18:15.24.00 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/records2707917558869312702.txt записей: 2
+12.18:15.24.00  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/records2707917558869312702.txt проверен, записей 2
+12.18:15.24.00 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле /var/folders/hc/k86q8cyx5cjdts8jg101sl_c0000gn/T/records11295437140474448421.txt записей: 1
+12.18:15.31.50  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/act.txt
+12.18:15.31.50 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 7
+12.18:15.31.50 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/no-such-file.txt
+12.18:15.31.50 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/one.txt записей: 1
+12.18:15.31.50 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/clients.txt записей: 2
+12.18:15.31.50 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/clients.txt записей: 2
+12.18:15.31.50  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/clients.txt проверен, записей 2
+12.18:15.31.50 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/one.txt записей: 1
+12.18:15.39.17 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/one.txt записей: 1
+12.18:19.10.46  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/act.txt
+12.18:19.10.46 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 7
+12.18:19.10.47 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/no-such-file.txt
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/one.txt записей: 1
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/clients.txt записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/clients.txt записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/clients.txt проверен, записей 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/one.txt записей: 1
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Admin.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 229
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Admin.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Appointment.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 126
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Appointment.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Client.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 376
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Client.csv проверен, записей 3
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Document.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 112
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Document.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Invoice.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 102
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Invoice.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/LaborItem.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 104
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/LaborItem.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Master.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 258
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Master.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Notification.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 98
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Notification.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Part.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 116
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Part.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/PartItem.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 128
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/PartItem.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Payment.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 98
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Payment.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Review.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 73
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Review.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/ScheduleSlot.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 87
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/ScheduleSlot.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/ServiceBay.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 69
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/ServiceBay.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/StockItem.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 115
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/StockItem.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/StockMovement.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 132
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/StockMovement.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/TireStorage.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 152
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/TireStorage.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Vehicle.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 156
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Vehicle.csv проверен, записей 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/WorkOrder.csv
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 174
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.18:19.10.47  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/WorkOrder.csv проверен, записей 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.18:19.10.47 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Admin/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 348
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Admin/1.xml проверен, записей 12
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Appointment/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 135
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Appointment/1.xml проверен, записей 5
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Client/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 364
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Client/1.xml проверен, записей 12
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Document/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 152
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Document/1.xml проверен, записей 6
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Invoice/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 144
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Invoice/1.xml проверен, записей 6
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/LaborItem/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 137
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/LaborItem/1.xml проверен, записей 5
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Master/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 366
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Master/1.xml проверен, записей 12
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Notification/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 161
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Notification/1.xml проверен, записей 6
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Part/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 282
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Part/1.xml проверен, записей 11
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Part/2.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 285
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Part/2.xml проверен, записей 11
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/PartItem/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 161
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/PartItem/1.xml проверен, записей 6
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Payment/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 135
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Payment/1.xml проверен, записей 5
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Review/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 143
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Review/1.xml проверен, записей 6
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/ScheduleSlot/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 129
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/ScheduleSlot/1.xml проверен, записей 5
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/ServiceBay/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 187
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/ServiceBay/1.xml проверен, записей 7
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/StockItem/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 234
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/StockItem/1.xml проверен, записей 8
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/StockMovement/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 166
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/StockMovement/1.xml проверен, записей 6
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/TireStorage/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 215
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/TireStorage/1.xml проверен, записей 7
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Vehicle/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 277
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Vehicle/1.xml проверен, записей 11
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/WorkOrder/1.xml
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 225
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/WorkOrder/1.xml проверен, записей 7
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/act.txt
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 7
+12.24:22.06.23 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/no-such-file.txt
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/one.txt записей: 1
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/clients.txt записей: 2
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/clients.txt записей: 2
+12.24:22.06.23  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/clients.txt проверен, записей 2
+12.24:22.06.23 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/one.txt записей: 1
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Admin.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 229
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Admin.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Appointment.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 126
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Appointment.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Client.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 376
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Client.csv проверен, записей 3
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Document.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 112
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Document.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Invoice.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 102
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Invoice.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/LaborItem.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 104
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/LaborItem.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Master.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 258
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Master.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Notification.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 98
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Notification.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Part.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 116
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Part.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/PartItem.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 128
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/PartItem.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Payment.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 98
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Payment.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Review.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 73
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Review.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/ScheduleSlot.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 87
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/ScheduleSlot.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/ServiceBay.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 69
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/ServiceBay.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/StockItem.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 115
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/StockItem.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/StockMovement.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 132
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/StockMovement.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/TireStorage.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 152
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/TireStorage.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Vehicle.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 156
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/Vehicle.csv проверен, записей 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/WorkOrder.csv
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 174
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:22.06.24  INFO	ru.sfedu.autoservice.service.FileService:50 - Файл data/WorkOrder.csv проверен, записей 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:22.06.24 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Admin/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Appointment/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Client/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Document/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Invoice/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/LaborItem/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Master/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Notification/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Part/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Part/2.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/PartItem/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Payment/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Review/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/ScheduleSlot/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/ServiceBay/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/StockItem/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/StockMovement/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/TireStorage/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Vehicle/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/WorkOrder/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Admin/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 348
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Appointment/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 135
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Client/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 364
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Document/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 152
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Invoice/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 144
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/LaborItem/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 137
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Master/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 366
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Notification/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 161
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Part/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 282
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Part/2.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 285
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/PartItem/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 161
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Payment/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 135
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Review/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 143
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/ScheduleSlot/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 129
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/ServiceBay/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 187
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/StockItem/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 234
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/StockMovement/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 166
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/TireStorage/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 215
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Vehicle/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 277
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/WorkOrder/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 225
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Admin/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Appointment/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Client/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Document/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Invoice/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/LaborItem/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Master/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Notification/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Part/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Part/2.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/PartItem/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Payment/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Review/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/ScheduleSlot/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/ServiceBay/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/StockItem/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/StockMovement/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/TireStorage/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Vehicle/1.xml.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/WorkOrder/1.xml.missing
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Client.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 376
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/no-such-Client.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Client.csv проверен, записей 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Part/no-such.xml
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Part/1.xml
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 282
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Part/1.xml проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Admin.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Appointment.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Client.csv проверен, записей 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Document.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Invoice.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/LaborItem.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Master.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Notification.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Part.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/PartItem.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Payment.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Review.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/ScheduleSlot.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/ServiceBay.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/StockItem.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/StockMovement.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/TireStorage.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Vehicle.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/WorkOrder.csv проверен, записей 1
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Admin.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 229
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Appointment.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 126
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Client.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 376
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Document.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 112
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Invoice.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 102
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/LaborItem.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 104
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Master.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 258
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Notification.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 98
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Part.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 116
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/PartItem.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 128
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Payment.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 98
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Review.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 73
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/ScheduleSlot.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 87
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/ServiceBay.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 69
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/StockItem.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 115
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/StockMovement.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 132
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/TireStorage.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 152
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Vehicle.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 156
+12.24:23.05.30  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/WorkOrder.csv
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 174
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:23.05.30 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Admin.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Appointment.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Client.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Document.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Invoice.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/LaborItem.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Master.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Notification.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Part.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/PartItem.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Payment.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Review.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/ScheduleSlot.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/ServiceBay.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/StockItem.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/StockMovement.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/TireStorage.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Vehicle.csv.missing
+12.24:23.05.30 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/WorkOrder.csv.missing
+12.24:23.11.13  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Client.csv
+12.24:23.11.13 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 376
+12.24:23.11.13 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/no-such-Client.csv
+12.24:23.11.13 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.11.13 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.11.13  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Client.csv проверен, записей 2
+12.24:23.11.13 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.11.13 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.11.13 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.11.13 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.11.13 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Part/no-such.xml
+12.24:23.11.13  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Part/1.xml
+12.24:23.11.13 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 282
+12.24:23.11.13 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.11.13 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.11.13 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.11.13  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Part/1.xml проверен, записей 1
+12.24:23.11.13 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.11.13 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.11.28  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Client.csv
+12.24:23.11.28 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 376
+12.24:23.11.28 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/no-such-Client.csv
+12.24:23.11.28 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.11.28 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.11.28  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Client.csv проверен, записей 2
+12.24:23.11.28 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.11.28 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.11.28 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.11.28 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.11.28 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Part/no-such.xml
+12.24:23.11.28  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Part/1.xml
+12.24:23.11.28 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 282
+12.24:23.11.28 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.11.28 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.11.28 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.11.28  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Part/1.xml проверен, записей 1
+12.24:23.11.28 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.11.28 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Admin.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Appointment.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Client.csv проверен, записей 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Document.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Invoice.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/LaborItem.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Master.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Notification.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Part.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/PartItem.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Payment.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Review.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/ScheduleSlot.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/ServiceBay.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/StockItem.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/StockMovement.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/TireStorage.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/Vehicle.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:81 - CSV data/WorkOrder.csv проверен, записей 1
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Admin.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 229
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Appointment.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 126
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Client.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 376
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Document.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 112
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Invoice.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 102
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/LaborItem.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 104
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Master.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 258
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Notification.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 98
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Part.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 116
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/PartItem.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 128
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Payment.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 98
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Review.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 73
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/ScheduleSlot.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 87
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/ServiceBay.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 69
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/StockItem.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 115
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/StockMovement.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 132
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/TireStorage.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 152
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Vehicle.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 156
+12.24:23.11.33  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/WorkOrder.csv
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 174
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client.csv записей: 3
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:23.11.33 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder.csv записей: 2
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Admin.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Appointment.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Client.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Document.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Invoice.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/LaborItem.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Master.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Notification.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Part.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/PartItem.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Payment.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Review.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/ScheduleSlot.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/ServiceBay.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/StockItem.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/StockMovement.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/TireStorage.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Vehicle.csv.missing
+12.24:23.11.33 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/WorkOrder.csv.missing
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Admin/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Appointment/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Client/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Document/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Invoice/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/LaborItem/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Master/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Notification/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Part/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Part/2.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/PartItem/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Payment/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Review/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/ScheduleSlot/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/ServiceBay/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/StockItem/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/StockMovement/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/TireStorage/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/Vehicle/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:70 - XML data/WorkOrder/1.xml проверен, записей 1
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Admin/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 348
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Appointment/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 135
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Client/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 364
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Document/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 152
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Invoice/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 144
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/LaborItem/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 137
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Master/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 366
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Notification/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 161
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Part/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 282
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Part/2.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 285
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/PartItem/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 161
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Payment/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 135
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Review/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 143
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/ScheduleSlot/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 129
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/ServiceBay/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 187
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/StockItem/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 234
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/StockMovement/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 166
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/TireStorage/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 215
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/Vehicle/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 277
+12.24:23.15.38  INFO	ru.sfedu.autoservice.service.FileService:19 - Файл открыт: data/WorkOrder/1.xml
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:20 - Доступно байт: 225
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Admin/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Appointment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Client/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Document/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Invoice/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/LaborItem/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Master/1.xml записей: 12
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Notification/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Part/2.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/PartItem/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Payment/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Review/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ScheduleSlot/1.xml записей: 5
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/ServiceBay/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockItem/1.xml записей: 8
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/StockMovement/1.xml записей: 6
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/TireStorage/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/Vehicle/1.xml записей: 11
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.15.38 DEBUG	ru.sfedu.autoservice.service.FileService:33 - В файле data/WorkOrder/1.xml записей: 7
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Admin/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Appointment/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Client/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Document/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Invoice/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/LaborItem/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Master/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Notification/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Part/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Part/2.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/PartItem/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Payment/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Review/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/ScheduleSlot/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/ServiceBay/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/StockItem/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/StockMovement/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/TireStorage/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/Vehicle/1.xml.missing
+12.24:23.15.38 ERROR	ru.sfedu.autoservice.service.FileService:22 - Файл не найден: data/WorkOrder/1.xml.missing

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<client>
+    <id>1</id>
+    <email>Client</email>
+    <passwordHash>Client</passwordHash>
+    <firstName>Client</firstName>
+    <lastName>Client</lastName>
+    <phone>Client</phone>
+    <emailVerified>false</emailVerified>
+    <loyaltyPoints>0</loyaltyPoints>
+    <companyName>Client</companyName>
+</client>

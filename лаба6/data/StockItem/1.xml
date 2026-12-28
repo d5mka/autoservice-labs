@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<stockItem>
+    <id>1</id>
+    <quantity>0</quantity>
+    <reservedQuantity>0</reservedQuantity>
+    <minQuantity>0</minQuantity>
+    <location>StockItem</location>
+</stockItem>

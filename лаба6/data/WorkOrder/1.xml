@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<workOrder>
+    <id>1</id>
+    <number>WorkOrder</number>
+    <cancellationReason>WorkOrder</cancellationReason>
+    <clientApproved>false</clientApproved>
+</workOrder>

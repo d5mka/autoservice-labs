@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<serviceBay>
+    <id>1</id>
+    <name>ServiceBay</name>
+    <bayType>ServiceBay</bayType>
+    <active>false</active>
+</serviceBay>
